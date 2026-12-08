@@ -1,0 +1,1 @@
+import{n as e,t}from"./App-CVq6YL8k.js";e(t,{target:document.getElementById(`app`)});
