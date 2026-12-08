@@ -335,7 +335,7 @@
   canvas { display: block; width: 100%; height: 100%; }
   main { position: relative; margin-top: -100vh; }
   section { height: 100vh; display: flex; align-items: center; padding: 0 6vw; }
-  .card { max-width: 26rem; background: rgba(13, 13, 15, 0.78); padding: 1.2rem 1.5rem; border-radius: 6px; }
+  .card { max-width: 26rem; min-width: min-content; /* grow for a hero wider than 26rem (×20,000) */background: rgba(13, 13, 15, 0.78); padding: 1.2rem 1.5rem; border-radius: 6px; }
   .hero { margin: 0; font-size: clamp(3rem, 8vw, 6.5rem); font-weight: 800; line-height: 1; color: #f2a541; letter-spacing: -0.02em; }
   .text { margin: 0.8rem 0 0; font-size: 1.3rem; line-height: 1.4; color: #eee; }
   .gauge { position: fixed; right: 6px; top: 8vh; height: 70vh; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 0.65rem; color: #8aa7c4; transition: opacity 0.4s; pointer-events: none; }
